@@ -1,6 +1,4 @@
-# Publishing Student Work
-
-Unique permissions are incorporated into the ViaNolaVie theme so that teachers can check work and pass it along to editors for publishing.
+### ViaNolaVie's theme incorporates unique permissions that help teachers check student work before passing it to editors for publication.
 
 The process begins when a student marks their work "Pending Review." This lets a teacher know that the work is ready to be seen. **Once a post is marking pending, the Student will not be able to delete it.**
 

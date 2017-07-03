@@ -1,10 +1,10 @@
-### Teachers can pass student work to editors for publication.
+## Teachers can pass student work to editors for publication.
 
-### The process begins when a student marks their work "Pending Review." This lets a teacher know that the work is ready to be checked. **Once a post is marked pending, the Student can't delete it.**
+### The process begins when a student marks their work "Pending Review." This lets a teacher know that the work is ready to be checked.
 
 <img width="735" alt="screen shot 2017-07-03 at 12 03 39 pm" src="https://user-images.githubusercontent.com/46652/27802947-9dfb379a-5fec-11e7-8b4d-b02f0867409d.png">
 
-### After the post is reviewed, teachers change a post's to "Ready for Editor."
+### After the post is reviewed, teachers change a post's status to "Ready for Editor."
 
 <img width="391" alt="screen shot 2017-07-03 at 12 41 08 pm" src="https://user-images.githubusercontent.com/46652/27803016-ebdae67c-5fec-11e7-8121-4b4fe642c281.png">
 
